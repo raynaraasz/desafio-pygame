@@ -1,0 +1,16 @@
+meu_jogo/
+
+   jogador_vs_blocos_som.py
+   colisao.wav
+   fundo.mp3
+som_colisao = pygame.mixer.Sound("colisao.wav")
+pygame.mixer.music.load("fundo.mp3")
+# Carrega o som de colisão
+som_colisao = pygame.mixer.Sound("colisao.wav")
+
+# Carrega e toca a música de fundo em loop
+pygame.mixer.music.load("fundo.mp3")
+pygame.mixer.music.play(-1)  # -1 = repete sem parar
+if som_colisao:
+    som_colisao.play()
+
